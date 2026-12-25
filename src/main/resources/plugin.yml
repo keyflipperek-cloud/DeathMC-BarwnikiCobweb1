@@ -1,0 +1,5 @@
+name: DeathMC-BarwnikiCobweb
+version: 1.0.0
+main: pl.deathmc.barwnikicobweb.BarwnikiCobweb
+api-version: '1.21'
+description: Wszystkie barwniki niszcza pajeczyny z szybkoscia miecza.
